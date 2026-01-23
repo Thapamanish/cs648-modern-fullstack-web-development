@@ -1,6 +1,6 @@
-# CS648-01: Advanced Topics in Web Applications
+# CS648: Modern Fullstack Web Development
 
-This repository contains my coursework for **CS648-01: Advanced Topics in Web Applications**.
+This repository contains my coursework for **CS648: Modern Fullstack Web Development**.
 
 ## Assignments
 
