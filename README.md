@@ -11,21 +11,10 @@ Each assignment is organized in its own Git branch using the naming format:
 
 Assignments are titled like: **M1 Lab 1** (where **M** stands for **Module**).
 
-### Modules
+### Assignment per modules
 
-#### Module 1
-
-- M1 Lab 1: (link to branch)
-- M1 Lab 2: (link to branch)
-
-#### Module 2
-
-- M2 Lab 1: (link to branch)
+- M1 Lab 1: [Link](https://github.com/Thapamanish/cs648-modern-fullstack-web-development/tree/M1-lab-1)
 
 ## How to view an assignment
 
 Open the branch for the assignment and read the `README.md` inside that branch.
-
-Example branch URL format:
-
-- `https://github.com/<your-username>/<your-repo>/tree/M1-lab-1`
