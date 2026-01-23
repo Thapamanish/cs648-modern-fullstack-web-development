@@ -1,31 +1,19 @@
-# CS648-01: Advanced Topics in Web Applications
+# M1 Lab 1
 
-This repository contains my coursework for **CS648-01: Advanced Topics in Web Applications**.
+Problems covered:
 
-## Assignments
+1. Larger or Smaller
+2. Coin Flip Game
+3. Coin Flip Game Redux
+4. Coin Flip Streak Game
+5. Looping a Triangle
+6. Odd or Even
+7. Marco! Polo!
+8. Countdown
 
-Each assignment is organized in its own Git branch using the naming format:
+## How to run
 
-- **M{module}-lab-{number}**
-  - Example: `M1-lab-1`
+Open `index.html` in a browser.
 
-Assignments are titled like: **M1 Lab 1** (where **M** stands for **Module**).
-
-### Modules
-
-#### Module 1
-
-- M1 Lab 1: (link to branch)
-- M1 Lab 2: (link to branch)
-
-#### Module 2
-
-- M2 Lab 1: (link to branch)
-
-## How to view an assignment
-
-Open the branch for the assignment and read the `README.md` inside that branch.
-
-Example branch URL format:
-
-- `https://github.com/<your-username>/<your-repo>/tree/M1-lab-1`
+- Some parts use `prompt()` and `alert()`.
+- Console output problems can be viewed in the browser DevTools console.
