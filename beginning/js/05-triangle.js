@@ -1,8 +1,8 @@
 "use strict";
 
-var line = "#";
+let line = "#";
 
-for (var i = 0; i < 7; i++) {
-  document.write(line + "<br>");
-  line = line + "#";
+for (let i = 0; i < 7; i++) {
+  console.log(line);
+  line += "#";
 }

@@ -1,13 +1,12 @@
 "use strict";
 
-var coinFlip;
+let coinFlip;
 
-for (var i = 0; i < 10; i++) {
+for (let i = 0; i < 10; i++) {
   coinFlip = Math.floor(Math.random() * 2); // 0 or 1
-
   if (coinFlip === 0) {
-    document.write("Heads<br>");
+    console.log("Heads");
   } else {
-    document.write("Tails<br>");
+    console.log("Tails");
   }
 }
