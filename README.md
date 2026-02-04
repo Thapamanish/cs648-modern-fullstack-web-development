@@ -1,20 +1,13 @@
-# CS648-01: Advanced Topics in Web Applications
+# M2 Lab 1
 
-This repository contains my coursework for **CS648-01: Advanced Topics in Web Applications**.
+Problems covered:
 
-## Assignments
+1. Practice with Functions
+2. Rock, Paper, Scissors Game
 
-Each assignment is organized in its own Git branch using the naming format:
+## How to run
 
-- **M{module}-lab-{number}**
-  - Example: `M1-lab-1`
+Open `index.html` in a browser.
 
-Assignments are titled like: **M1 Lab 1** (where **M** stands for **Module**).
-
-### Assignment per modules
-
-- M1 Lab 1: [Link](https://github.com/Thapamanish/cs648-modern-fullstack-web-development/tree/M1-lab-1)
-
-## How to view an assignment
-
-Open the branch for the assignment and read the `README.md` inside that branch.
+- The Rock, Paper, Scissors game uses `prompt()` and `alert()`.
+- Function output can be viewed in the browser DevTools console.
