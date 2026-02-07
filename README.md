@@ -1,20 +1,58 @@
-# CS648-01: Advanced Topics in Web Applications
+# M2 Lab 2
 
-This repository contains my coursework for **CS648-01: Advanced Topics in Web Applications**.
+## Employee Management System
 
-## Assignments
+### Problems covered:
 
-Each assignment is organized in its own Git branch using the naming format:
+1. HTML Form Creation with Bootstrap
+2. JavaScript Event Handling
+3. DOM Manipulation
+4. Arrow Functions and Anonymous Functions
+5. Form Validation and Data Collection
 
-- **M{module}-lab-{number}**
-  - Example: `M1-lab-1`
+### How to run
 
-Assignments are titled like: **M1 Lab 1** (where **M** stands for **Module**).
+1. Open `index.html` in a browser.
+2. Fill out the employee form with the following information:
+   - 8-Digit Employee ID (required, max 8 characters)
+   - Full Name (required)
+   - 4-Digit Extension (required, max 4 characters)
+   - Email (required, valid email format)
+   - Department (required, select from dropdown)
+3. Click the "Add Employee" button.
+4. Open the browser DevTools console (F12 or right-click → Inspect → Console) to view the submitted employee data.
 
-### Assignment per modules
+### Features
 
-- M1 Lab 1: [Link](https://github.com/Thapamanish/cs648-modern-fullstack-web-development/tree/M1-lab-1)
+- Bootstrap-styled form with validation
+- Prevents default form submission
+- Displays employee information in console
+- Uses concise arrow functions
+- Helper function (`$`) for simplified DOM element selection
 
-## How to view an assignment
+### Technologies Used
 
-Open the branch for the assignment and read the `README.md` inside that branch.
+- HTML5
+- CSS3
+- Bootstrap 5.3
+- JavaScript (ES6+ Arrow Functions)
+
+### File Structure
+
+```
+├── index.html
+└── js/
+    └── script.js
+```
+
+### Expected Output
+
+When the form is submitted, the console will display:
+
+```
+ID: [8-digit ID]
+Name: [Full Name]
+Extension: [4-digit extension]
+Email: [email address]
+Department: [department in lowercase]
+```
