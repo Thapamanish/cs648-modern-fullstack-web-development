@@ -1,20 +1,27 @@
-# CS648-01: Advanced Topics in Web Applications
+# M3 Lab 1
 
-This repository contains my coursework for **CS648-01: Advanced Topics in Web Applications**.
+## Problems covered:
 
-## Assignments
+- Practice with Arrays
+- Array creation using literal notation and constructor method
+- Accessing items by index and using `.length`
+- Inserting items with `splice()`
+- Removing items with the `delete` operator
+- Iterating with `for/in` and `for/of` loops
+- Sorting arrays and displaying results
+- Creating and displaying multiple arrays with formatted console output
+- Merging arrays with `concat()`
+- Reverse sorting an array
+- Retrieving first and last items (`shift()`, `slice()`)
+- Finding indices programmatically and replacing items
+- Multi-dimensional arrays and filtering by primitive data type with `filter()`
+- Anonymous functions with array parameters
+- Filtering false, null, 0, and blank values from an array
+- Selecting a random item from an array
+- Finding the largest number in a numeric array
 
-Each assignment is organized in its own Git branch using the naming format:
+## How to run
 
-- **M{module}-lab-{number}**
-  - Example: `M1-lab-1`
+Open `index.html` in a browser.
 
-Assignments are titled like: **M1 Lab 1** (where **M** stands for **Module**).
-
-### Assignment per modules
-
-- M1 Lab 1: [Link](https://github.com/Thapamanish/cs648-modern-fullstack-web-development/tree/M1-lab-1)
-
-## How to view an assignment
-
-Open the branch for the assignment and read the `README.md` inside that branch.
+Output can be viewed in the browser DevTools console.
