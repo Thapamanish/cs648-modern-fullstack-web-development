@@ -14,4 +14,5 @@ A simple browser-based employee management app built with HTML, Bootstrap, and v
 
 ## Screenshots
 
-> _(Add your screenshots here)_
+![Empty State](screenshots/empty.png)
+![With Employees](screenshots/employees.png)
