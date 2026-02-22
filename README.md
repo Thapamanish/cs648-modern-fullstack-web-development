@@ -1,20 +1,19 @@
-# CS648-01: Advanced Topics in Web Applications
+# M4 Lab 2
 
-This repository contains my coursework for **CS648-01: Advanced Topics in Web Applications**.
+## The Employee Management Application (Arrays & Web Storage)
 
-## Assignments
+A browser-based employee management app built with HTML, Bootstrap, and vanilla JavaScript. This version extends the original by using arrays and localStorage to persist employee data across browser sessions.
 
-Each assignment is organized in its own Git branch using the naming format:
+## Features
 
-- **M{module}-lab-{number}**
-  - Example: `M1-lab-1`
+- Loads an initial set of 5 employees automatically on page start
+- Add employees with an 8-digit ID, full name, 4-digit extension, email, and department
+- View all employees in a live-updating table
+- Delete any employee with a confirmation prompt
+- Employee count updates automatically when adding or removing entries
+- Form resets and focus returns to the ID field after each submission
+- Data is saved to localStorage so it persists when the browser is closed and reopened
 
-Assignments are titled like: **M1 Lab 1** (where **M** stands for **Module**).
+## Screenshots
 
-### Assignment per modules
-
-- M1 Lab 1: [Link](https://github.com/Thapamanish/cs648-modern-fullstack-web-development/tree/M1-lab-1)
-
-## How to view an assignment
-
-Open the branch for the assignment and read the `README.md` inside that branch.
+![With Employees](screenshots/employees.png)
