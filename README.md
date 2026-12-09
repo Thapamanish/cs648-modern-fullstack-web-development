@@ -1,5 +1,7 @@
 # CS648: Modern Fullstack Web Development
 
+> **Retired.** This coursework repository is preserved as a reference. The individual assignments are available on the branches listed below.
+
 This repository contains my coursework for **CS648: Modern Fullstack Web Development**.
 
 ## Assignments
