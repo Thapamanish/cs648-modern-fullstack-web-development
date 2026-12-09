@@ -1,6 +1,10 @@
-# CS648: Modern Fullstack Web Development
+# CS648 · Modern Fullstack Web Development
 
-> **Retired.** This coursework repository is preserved as a reference. The individual assignments are available on the branches listed below.
+**Status** · Archived.
+
+A coursework index for nine web development labs. Open a lab’s branch to find its source and setup notes.
+
+Start with [Module 1 Lab 1](https://github.com/Thapamanish/cs648-modern-fullstack-web-development/tree/M1-lab-1), or choose an assignment from the branch index below.
 
 This repository contains my coursework for **CS648: Modern Fullstack Web Development**.
 
